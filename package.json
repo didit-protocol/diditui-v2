@@ -57,7 +57,7 @@
     "minimist": "1.2.8",
     "parse-svg-path": "^0.2.0",
     "path": "^0.12.7",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "rollup": "^4.67.4",
     "rollup-plugin-dts": "^6.5.1",
