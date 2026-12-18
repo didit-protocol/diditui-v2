@@ -158,7 +158,7 @@ importers:
         version: 5.1.0(vite@8.3.8)(vitest@5.1.0)
       '@vitest/browser-playwright':
         specifier: ^5.1.0
-        version: 5.1.0(playwright@1.64.1)(vite@8.3.8)(vitest@5.1.0)
+        version: 5.1.0(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.0)
       '@vitest/coverage-v8':
         specifier: ^5.1.0
         version: 5.1.0(@vitest/browser@5.1.0)(vitest@5.1.0)
@@ -166,8 +166,8 @@ importers:
         specifier: ^10.14.0
         version: 10.14.0
       playwright:
-        specifier: ^1.62.1
-        version: 1.64.1
+        specifier: ^1.66.0
+        version: 1.66.0
       storybook:
         specifier: ^10.6.7
         version: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
@@ -394,7 +394,7 @@ importers:
         version: 10.2.0(eslint@10.14.0)
       eslint-config-turbo:
         specifier: ^2.11.10
-        version: 2.11.10(eslint@10.14.0)(turbo@2.11.15)
+        version: 2.11.10(eslint@10.14.0)(turbo@2.11.17)
       eslint-plugin-mdx:
         specifier: ^3.9.4
         version: 3.9.4(eslint@10.14.0)
@@ -4943,7 +4943,7 @@ packages:
       '@storybook/global': 5.0.0
       '@storybook/icons': 2.2.0(react@19.3.1)
       '@vitest/browser': 5.1.0(vite@8.3.8)(vitest@5.1.0)
-      '@vitest/browser-playwright': 5.1.0(playwright@1.64.1)(vite@8.3.8)(vitest@5.1.0)
+      '@vitest/browser-playwright': 5.1.0(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.0)
       storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
       vitest: 5.1.0(@vitest/browser-playwright@5.1.0)(@vitest/coverage-v8@5.1.0)(vite@8.3.8)
     transitivePeerDependencies:
@@ -5434,8 +5434,8 @@ packages:
     dev: true
     optional: true
 
-  /@turbo/darwin-64@2.11.15:
-    resolution: {integrity: sha512-blAnL9PI8FSDBWSRd29nj4ejSfNPC+jYN2cdJClvj+lS4DXESbwBdddelcykhVQ+W+KOctYFR7SoKCqB1hHwvw==}
+  /@turbo/darwin-64@2.11.17:
+    resolution: {integrity: sha512-MpAFeWLH3DSXtT/N47Ix8LceqMuFXiPc9PBkRSu7vcx+0rUcQwzWP0SOfhxeceKxcoyT15H4LTxKb8JCwtrE8Q==}
     cpu: [x64]
     os: [darwin]
     requiresBuild: true
@@ -5450,8 +5450,8 @@ packages:
     dev: true
     optional: true
 
-  /@turbo/darwin-arm64@2.11.15:
-    resolution: {integrity: sha512-LRTLVdZ9uW52yc7fSQnsvVM9Ka0eCM+BVjYoKzO2u0Z0lGKQUhgT6P4rKODKb+coMzv2Pw7IJbGOCM7CRfLYag==}
+  /@turbo/darwin-arm64@2.11.17:
+    resolution: {integrity: sha512-vlLEfRblrxKhhe+V2GjogzaLK0r1KmHljcnll+ZPtfJ8Ywt9RANhey1i7P6wFgxU30My0MBW2Ud+aYiyXe0Gig==}
     cpu: [arm64]
     os: [darwin]
     requiresBuild: true
@@ -5466,8 +5466,8 @@ packages:
     dev: true
     optional: true
 
-  /@turbo/linux-64@2.11.15:
-    resolution: {integrity: sha512-SK5v/91F8fJ6ovOgprL8Fpxop4G9q4lobNrSDO4xxso5OnM1XG0GXqgH72o2rqQFOwKSkDhlwGcUY7NpvKfVNw==}
+  /@turbo/linux-64@2.11.17:
+    resolution: {integrity: sha512-5mMPoTqd0t/ysG/C8MwVzGtYvEd6D5X7TfUfLho7sgHwVkpo4qZCuK2xvkpA03dr54yVSDS0PDqdiR8eDylEaA==}
     cpu: [x64]
     os: [android, linux]
     requiresBuild: true
@@ -5482,8 +5482,8 @@ packages:
     dev: true
     optional: true
 
-  /@turbo/linux-arm64@2.11.15:
-    resolution: {integrity: sha512-ATzLQZg++jxMs4XUw1ogaYLtwodXOQRzEUif7xd69DakvfNo6lYJEgDwgcaVtLIGAXqLRt4eNIOtlhoeajzRww==}
+  /@turbo/linux-arm64@2.11.17:
+    resolution: {integrity: sha512-Zn6KWvQHJXdhionK/dshA7AQSdu6x/vwpG2COXWJo6za3b93bHVYJnHilKbGtTuom+X1qMtmyySC2iLnKtW/Lw==}
     cpu: [arm64]
     os: [android, linux]
     requiresBuild: true
@@ -5498,8 +5498,8 @@ packages:
     dev: true
     optional: true
 
-  /@turbo/windows-64@2.11.15:
-    resolution: {integrity: sha512-LgFkFZyL4rDuZ57EvRlnvTilvtel87yrlOmb/hhJzzeE4zxuFjzEWWB68jQ1K/pk0RgvLKI6lRl15hMiwSpDyg==}
+  /@turbo/windows-64@2.11.17:
+    resolution: {integrity: sha512-KMDGd+pWezbzjY8u7ThpDTUdAjMq0joj+SlfjgFCiMTf0vuQgvFE1YEd4vQydeHWYao7MZrvYIf2fJMrkA9IUw==}
     cpu: [x64]
     os: [win32]
     requiresBuild: true
@@ -5514,8 +5514,8 @@ packages:
     dev: true
     optional: true
 
-  /@turbo/windows-arm64@2.11.15:
-    resolution: {integrity: sha512-KV0AexqRhvcfoqTIf/ajlgshMa6pBNUENruU7rcU8ZBBmSsoiCpKYHOKKC1CykE7qTbyjVzX5tVpFn8NwNNOEg==}
+  /@turbo/windows-arm64@2.11.17:
+    resolution: {integrity: sha512-5/uqWt1QcGV9uMcIhAwVmr3iN4KiQNV6a16+MgXjl77Qqcg+guwerDfwvWoJ6vqEIz3oY6srD+NLbUWSNcGScQ==}
     cpu: [arm64]
     os: [win32]
     requiresBuild: true
@@ -6108,7 +6108,7 @@ packages:
       vite: 8.3.8(@types/node@26.6.6)(esbuild@0.28.2)
     dev: true
 
-  /@vitest/browser-playwright@5.1.0(playwright@1.64.1)(vite@8.3.8)(vitest@5.1.0):
+  /@vitest/browser-playwright@5.1.0(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.0):
     resolution: {integrity: sha512-3PbVvX/KNeUEzUeTTXw5bQDyfJS+WqU/UJ8RNWIojHb0mE6d/IBjuLmt+i7OpJ00tjNWv0O6XBm5ler/tEf3eg==}
     peerDependencies:
       playwright: '*'
@@ -6116,7 +6116,7 @@ packages:
     dependencies:
       '@vitest/browser': 5.1.0(vite@8.3.8)(vitest@5.1.0)
       '@vitest/mocker': 5.1.0(vite@8.3.8)
-      playwright: 1.64.1
+      playwright: 1.66.0
       tinyrainbow: 3.2.0
       vitest: 5.1.0(@vitest/browser-playwright@5.1.0)(@vitest/coverage-v8@5.1.0)(vite@8.3.8)
     transitivePeerDependencies:
@@ -7921,15 +7921,15 @@ packages:
       eslint: 10.14.0
     dev: true
 
-  /eslint-config-turbo@2.11.10(eslint@10.14.0)(turbo@2.11.15):
+  /eslint-config-turbo@2.11.10(eslint@10.14.0)(turbo@2.11.17):
     resolution: {integrity: sha512-3FKm3MCnCN/K9IjyOksKiSu79yfkB6dD8lm6rV3ipCodixPRfAcOtQhsg7diTLwQFBIK08wBeB7gsENJfpU3Mw==}
     peerDependencies:
       eslint: '>6.6.0'
       turbo: '>2.0.0'
     dependencies:
       eslint: 10.14.0
-      eslint-plugin-turbo: 2.11.10(eslint@10.14.0)(turbo@2.11.15)
-      turbo: 2.11.15
+      eslint-plugin-turbo: 2.11.10(eslint@10.14.0)(turbo@2.11.17)
+      turbo: 2.11.17
     dev: true
 
   /eslint-import-resolver-node@0.3.10:
@@ -8186,7 +8186,7 @@ packages:
       - typescript
     dev: true
 
-  /eslint-plugin-turbo@2.11.10(eslint@10.14.0)(turbo@2.11.15):
+  /eslint-plugin-turbo@2.11.10(eslint@10.14.0)(turbo@2.11.17):
     resolution: {integrity: sha512-he4kQi41ZX8KM9fxCCl9cmhbk37bNnXR0EVGP6xc12KvxfoosfHmMVsdo7zX2a1G/iPhbLaXSATZorXAA5eXOw==}
     peerDependencies:
       eslint: '>6.6.0'
@@ -8194,7 +8194,7 @@ packages:
     dependencies:
       dotenv: 16.0.3
       eslint: 10.14.0
-      turbo: 2.11.15
+      turbo: 2.11.17
     dev: true
 
   /eslint-scope@9.1.2:
@@ -11243,18 +11243,18 @@ packages:
       pathe: 2.0.3
     dev: true
 
-  /playwright-core@1.64.1:
-    resolution: {integrity: sha512-BC4s8y6SEVA6Q1rSxZTto8hI1KUI3xXlHGZgvGqP4IqPdI/a6FX9H29IDNz7vKo9l21b6LfYosScPL6M3xxyDQ==}
+  /playwright-core@1.66.0:
+    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
     engines: {node: '>=20'}
     hasBin: true
     dev: true
 
-  /playwright@1.64.1:
-    resolution: {integrity: sha512-HCrVhHr5QQuwYoswEUGTb7gGp522yflbv/ST8nF4sFWGuLjQCt17Q/EubpGGSNKYn1tsTCPZxqHhHCfVURu7UA==}
+  /playwright@1.66.0:
+    resolution: {integrity: sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==}
     engines: {node: '>=20'}
     hasBin: true
     dependencies:
-      playwright-core: 1.64.1
+      playwright-core: 1.66.0
     dev: true
 
   /pngjs@5.0.0:
@@ -12897,16 +12897,16 @@ packages:
       '@turbo/windows-arm64': 2.11.10
     dev: true
 
-  /turbo@2.11.15:
-    resolution: {integrity: sha512-2nDMgdKFMaNHm7nqmtk7JDFXLOSG9EzAbSjdT1v1f9CZYAFg9l0tLtopDVpsZaOYPktJV5/ELqMJUjoUT3AGBQ==}
+  /turbo@2.11.17:
+    resolution: {integrity: sha512-ISA2d/v3zKaj1OCzV+KX6kAzjU44x0+1p6YrP+NYWzxm7L4CoXwxFAJhzpWEsMmTwOs8bFiV8ms8olpu8QTY0w==}
     hasBin: true
     optionalDependencies:
-      '@turbo/darwin-64': 2.11.15
-      '@turbo/darwin-arm64': 2.11.15
-      '@turbo/linux-64': 2.11.15
-      '@turbo/linux-arm64': 2.11.15
-      '@turbo/windows-64': 2.11.15
-      '@turbo/windows-arm64': 2.11.15
+      '@turbo/darwin-64': 2.11.17
+      '@turbo/darwin-arm64': 2.11.17
+      '@turbo/linux-64': 2.11.17
+      '@turbo/linux-arm64': 2.11.17
+      '@turbo/windows-64': 2.11.17
+      '@turbo/windows-arm64': 2.11.17
     dev: true
 
   /tw-animate-css@1.4.0:
@@ -13511,7 +13511,7 @@ packages:
         optional: true
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/browser-playwright': 5.1.0(playwright@1.64.1)(vite@8.3.8)(vitest@5.1.0)
+      '@vitest/browser-playwright': 5.1.0(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.0)
       '@vitest/coverage-v8': 5.1.0(@vitest/browser@5.1.0)(vitest@5.1.0)
       '@vitest/mocker': 5.1.0(vite@8.3.8)
       chai: 6.3.0
