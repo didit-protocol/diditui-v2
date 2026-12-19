@@ -393,8 +393,8 @@ importers:
         specifier: ^10.2.0
         version: 10.2.0(eslint@10.14.0)
       eslint-config-turbo:
-        specifier: ^2.11.10
-        version: 2.11.10(eslint@10.14.0)(turbo@2.11.17)
+        specifier: ^2.11.16
+        version: 2.11.16(eslint@10.14.0)(turbo@2.11.17)
       eslint-plugin-mdx:
         specifier: ^3.9.4
         version: 3.9.4(eslint@10.14.0)
@@ -8034,14 +8034,14 @@ packages:
       eslint: 10.14.0
     dev: true
 
-  /eslint-config-turbo@2.11.10(eslint@10.14.0)(turbo@2.11.17):
-    resolution: {integrity: sha512-3FKm3MCnCN/K9IjyOksKiSu79yfkB6dD8lm6rV3ipCodixPRfAcOtQhsg7diTLwQFBIK08wBeB7gsENJfpU3Mw==}
+  /eslint-config-turbo@2.11.16(eslint@10.14.0)(turbo@2.11.17):
+    resolution: {integrity: sha512-nw0hgIY4Kf4x+Ftp8/BGw6uioC4HkBdDdFMXyPsk6x/8f8gH0EdLXrnxAEuD1p77zgras4vcbrGS2Cf7/lawpQ==}
     peerDependencies:
       eslint: '>6.6.0'
       turbo: '>2.0.0'
     dependencies:
       eslint: 10.14.0
-      eslint-plugin-turbo: 2.11.10(eslint@10.14.0)(turbo@2.11.17)
+      eslint-plugin-turbo: 2.11.16(eslint@10.14.0)(turbo@2.11.17)
       turbo: 2.11.17
     dev: true
 
@@ -8300,11 +8300,14 @@ packages:
       - typescript
     dev: true
 
-  /eslint-plugin-turbo@2.11.10(eslint@10.14.0)(turbo@2.11.17):
-    resolution: {integrity: sha512-he4kQi41ZX8KM9fxCCl9cmhbk37bNnXR0EVGP6xc12KvxfoosfHmMVsdo7zX2a1G/iPhbLaXSATZorXAA5eXOw==}
+  /eslint-plugin-turbo@2.11.16(eslint@10.14.0)(turbo@2.11.17):
+    resolution: {integrity: sha512-VQli+fRveg27JTcP9ubFNHOg+iQsLXGEiSw3YVf/wA5PFlAR+Num/wGvuc5+4OEUZXI/rAaEo8BCjkEH+gP4YA==}
     peerDependencies:
       eslint: '>6.6.0'
       turbo: '>2.0.0'
+    peerDependenciesMeta:
+      eslint:
+        optional: true
     dependencies:
       dotenv: 16.0.3
       eslint: 10.14.0
