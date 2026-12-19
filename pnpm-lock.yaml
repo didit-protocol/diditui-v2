@@ -124,8 +124,8 @@ importers:
         version: 2.0.8(@types/react@19.3.3)(react-dom@19.3.1)(react@19.3.1)
     devDependencies:
       '@chromatic-com/storybook':
-        specifier: ^5.3.0
-        version: 5.6.0(storybook@10.6.7)
+        specifier: ^5.6.1
+        version: 5.6.1(storybook@10.6.7)
       '@diditui/eslint-config':
         specifier: workspace:*
         version: link:../../packages/eslint-config
@@ -963,15 +963,15 @@ packages:
       human-id: 4.2.2
     dev: true
 
-  /@chromatic-com/storybook@5.6.0(storybook@10.6.7):
-    resolution: {integrity: sha512-Z7YMtr9DVwegQeWcBeQaiK5dLcAvgpX53Qr/eGGYTyAEqTb1meUr5VQNq1wmst0Lj+gT6lQEco0PuFfUuf3jzA==}
-    engines: {node: '>=20.0.0', yarn: '>=1.22.18'}
+  /@chromatic-com/storybook@5.6.1(storybook@10.6.7):
+    resolution: {integrity: sha512-5MspKOlhebkAqpPLdqGm9SdOeg0icyv96mVq8CtjpqCqKmVV5o+WTxidcSyXcgN6UKSxYqEF2V8fDy9mUu1F7A==}
+    engines: {node: '>=20.0.0'}
     peerDependencies:
-      storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0
+      storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0
     dependencies:
       '@neoconfetti/react': 1.0.0
-      chromatic: 18.13.3
-      jsonfile: 6.1.0
+      chromatic: 18.19.1
+      jsonfile: 6.2.1
       storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
       strip-ansi: 7.2.0
     transitivePeerDependencies:
@@ -6475,8 +6475,8 @@ packages:
     engines: {node: '>=8'}
     dev: true
 
-  /ansi-regex@6.3.0:
-    resolution: {integrity: sha512-WpDfL7NO6j7tH88IDBNVdUJxDh9nmCteAVW9dsep846XdwF4naCBK+/tGLX3KJgcpgMRXCFlTM2hKGoK9FsdrQ==}
+  /ansi-regex@6.6.0:
+    resolution: {integrity: sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g==}
     engines: {node: '>=12'}
     dev: true
 
@@ -7066,8 +7066,8 @@ packages:
     engines: {node: '>=10'}
     dev: true
 
-  /chromatic@18.13.3:
-    resolution: {integrity: sha512-86wzIxGIdDMBvyYWCXF+V0RyckI+3kl6ki9lJoZem6a0UfwHtEEg5ruORpryTpu6c9dVtBk2qSTX4xtkz3gwsA==}
+  /chromatic@18.19.1:
+    resolution: {integrity: sha512-ejQXqLqce09Wb1SagdT9/lKKD1nntX2g6Y8ZonBl9y8RftjOTgP22lYmQLHJU0dYssGLWt+PjymlQIM4khAIqw==}
     engines: {node: '>=22.0.0'}
     hasBin: true
     peerDependencies:
@@ -7082,7 +7082,7 @@ packages:
       '@chromatic-com/vitest':
         optional: true
     dependencies:
-      semver: 7.8.5
+      semver: 7.8.6
     dev: true
 
   /ci-info@4.5.0:
@@ -9664,14 +9664,6 @@ packages:
 
   /jsonc-parser@3.3.1:
     resolution: {integrity: sha512-HUgH65KyejrUFPvHFPbqOY0rsFip3Bo5wb4ngvdi1EpCYWUQDC5V+Y7mZws+DLkr4M//zQJoanu1SP+87Dv1oQ==}
-    dev: true
-
-  /jsonfile@6.1.0:
-    resolution: {integrity: sha512-5dgndWOriYSm5cnYaJNhalLNDKOqFwyDB/rr1E9ZsGciGvKPs8R2xYGCacuf3z6K1YKDz182fd+fY3cn3pMqXQ==}
-    dependencies:
-      universalify: 2.0.1
-    optionalDependencies:
-      graceful-fs: 4.2.12
     dev: true
 
   /jsonfile@6.2.1:
@@ -12698,7 +12690,7 @@ packages:
     resolution: {integrity: sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w==}
     engines: {node: '>=12'}
     dependencies:
-      ansi-regex: 6.3.0
+      ansi-regex: 6.6.0
     dev: true
 
   /strip-bom-string@1.0.0:
