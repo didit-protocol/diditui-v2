@@ -57,11 +57,11 @@ importers:
         specifier: ^0.12.7
         version: 0.12.7
       prettier:
-        specifier: ^3.10.2
-        version: 3.10.2
+        specifier: ^3.10.3
+        version: 3.10.3
       prettier-plugin-tailwindcss:
         specifier: ^0.8.1
-        version: 0.8.1(prettier@3.10.2)
+        version: 0.8.1(prettier@3.10.3)
       rollup:
         specifier: ^4.67.4
         version: 4.67.4
@@ -170,7 +170,7 @@ importers:
         version: 1.66.0
       storybook:
         specifier: ^10.6.7
-        version: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
+        version: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
       tailwindcss:
         specifier: ^4.3.5
         version: 4.3.5
@@ -414,8 +414,8 @@ importers:
         specifier: ^17.14.0
         version: 17.14.0
       prettier:
-        specifier: ^3.10.2
-        version: 3.10.2
+        specifier: ^3.10.3
+        version: 3.10.3
       typescript-eslint:
         specifier: ^8.72.2
         version: 8.72.2(eslint@10.14.0)(typescript@5.9.3)
@@ -972,7 +972,7 @@ packages:
       '@neoconfetti/react': 1.0.0
       chromatic: 18.19.1
       jsonfile: 6.2.1
-      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
+      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
       strip-ansi: 7.2.0
     transitivePeerDependencies:
       - '@chromatic-com/cypress'
@@ -4900,7 +4900,7 @@ packages:
     dependencies:
       '@storybook/global': 5.0.0
       axe-core: 4.14.0
-      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
+      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
     dev: true
 
   /@storybook/addon-docs@10.6.7(@types/react-dom@19.3.0)(@types/react@19.3.3)(storybook@10.6.7):
@@ -4918,7 +4918,7 @@ packages:
       '@types/react': 19.3.3
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
+      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
       ts-dedent: 2.3.0
       unplugin: 2.3.11
     transitivePeerDependencies:
@@ -4944,7 +4944,7 @@ packages:
       '@storybook/icons': 2.2.0(react@19.3.1)
       '@vitest/browser': 5.1.0(vite@8.3.8)(vitest@5.1.0)
       '@vitest/browser-playwright': 5.1.2(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.0)
-      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
+      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
       vitest: 5.1.0(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.0)(vite@8.3.8)
     transitivePeerDependencies:
       - react
@@ -4956,7 +4956,7 @@ packages:
       storybook: ^10.6.7
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
     dependencies:
-      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
+      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
       ts-dedent: 2.3.0
       vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)
     dev: true
@@ -4991,7 +4991,7 @@ packages:
       '@types/react-dom': 19.3.0(@types/react@19.3.3)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
+      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
     dev: true
 
   /@storybook/react-vite@10.6.7(@types/react-dom@19.3.0)(@types/react@19.3.3)(react-dom@19.3.1)(react@19.3.1)(rollup@4.67.4)(storybook@10.6.7)(typescript@5.9.3)(vite@8.3.8):
@@ -5016,7 +5016,7 @@ packages:
       react-docgen: 8.0.4
       react-dom: 19.3.1(react@19.3.1)
       resolve: 1.22.14
-      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
+      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
       tsconfig-paths: 4.2.0
       typescript: 5.9.3
       vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)
@@ -5052,7 +5052,7 @@ packages:
       react-docgen: 8.0.4
       react-docgen-typescript: 2.4.0(typescript@5.9.3)
       react-dom: 19.3.1(react@19.3.1)
-      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
+      storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
       typescript: 5.9.3
     transitivePeerDependencies:
       - supports-color
@@ -6246,7 +6246,7 @@ packages:
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.5.1
-      vite: 8.3.8(@types/node@26.6.6)(esbuild@0.28.2)
+      vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)
     dev: true
 
   /@vitest/pretty-format@3.2.4:
@@ -11403,7 +11403,7 @@ packages:
       fast-diff: 1.3.0
     dev: true
 
-  /prettier-plugin-tailwindcss@0.8.1(prettier@3.10.2):
+  /prettier-plugin-tailwindcss@0.8.1(prettier@3.10.3):
     resolution: {integrity: sha512-iaFMYqDsE4ffdDkn5qup0j5f2aCEBFZrdrZnvu9QKTlWx/iGPeQ4HHu7b7fCPMxeo9nwQBiOAh2nSypdFYWJkw==}
     engines: {node: '>=20.19'}
     peerDependencies:
@@ -11458,11 +11458,11 @@ packages:
       prettier-plugin-svelte:
         optional: true
     dependencies:
-      prettier: 3.10.2
+      prettier: 3.10.3
     dev: true
 
-  /prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  /prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
     dev: true
@@ -12514,7 +12514,7 @@ packages:
       internal-slot: 1.1.0
     dev: true
 
-  /storybook@10.6.7(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1):
+  /storybook@10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1):
     resolution: {integrity: sha512-/1h87XqC+8tZ5PQ/GVWOg78tCQuEAshYWwok5niBcnHEKzZy6Ls06uuT5/rhQ3iUB0y8iexEVHmUe3jaaxNguw==}
     hasBin: true
     peerDependencies:
@@ -12543,7 +12543,7 @@ packages:
       open: 10.2.0
       oxc-parser: 0.127.0
       oxc-resolver: 11.21.2
-      prettier: 3.10.2
+      prettier: 3.10.3
       recast: 0.23.21
       semver: 7.8.6
       use-sync-external-store: 1.7.0(react@19.3.1)
