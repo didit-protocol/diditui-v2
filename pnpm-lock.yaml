@@ -158,7 +158,7 @@ importers:
         version: 5.1.0(vite@8.3.8)(vitest@5.1.0)
       '@vitest/browser-playwright':
         specifier: ^5.1.2
-        version: 5.1.2(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.0)
+        version: 5.1.2(playwright@1.66.1)(vite@8.3.8)(vitest@5.1.0)
       '@vitest/coverage-v8':
         specifier: ^5.1.2
         version: 5.1.2(@vitest/browser@5.1.0)(vitest@5.1.0)
@@ -166,8 +166,8 @@ importers:
         specifier: ^10.14.0
         version: 10.14.0
       playwright:
-        specifier: ^1.66.0
-        version: 1.66.0
+        specifier: ^1.66.1
+        version: 1.66.1
       storybook:
         specifier: ^10.6.7
         version: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
@@ -5045,7 +5045,7 @@ packages:
       '@storybook/global': 5.0.0
       '@storybook/icons': 2.2.0(react@19.3.1)
       '@vitest/browser': 5.1.0(vite@8.3.8)(vitest@5.1.0)
-      '@vitest/browser-playwright': 5.1.2(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.0)
+      '@vitest/browser-playwright': 5.1.2(playwright@1.66.1)(vite@8.3.8)(vitest@5.1.0)
       storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
       vitest: 5.1.0(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(vite@8.3.8)
     transitivePeerDependencies:
@@ -6212,7 +6212,7 @@ packages:
       vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)
     dev: true
 
-  /@vitest/browser-playwright@5.1.2(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.0):
+  /@vitest/browser-playwright@5.1.2(playwright@1.66.1)(vite@8.3.8)(vitest@5.1.0):
     resolution: {integrity: sha512-fwkxsv+FGONg0liOTRJ0zEvxf0phquLCshOM3Ufg3o/zAvb/5bN3GPT0Y/pcx6V3+skbDF7FZu++yaOChFQIjA==}
     peerDependencies:
       playwright: '*'
@@ -6220,7 +6220,7 @@ packages:
     dependencies:
       '@vitest/browser': 5.1.2(vite@8.3.8)(vitest@5.1.0)
       '@vitest/mocker': 5.1.2(vite@8.3.8)
-      playwright: 1.66.0
+      playwright: 1.66.1
       tinyrainbow: 3.2.1
       vitest: 5.1.0(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(vite@8.3.8)
     transitivePeerDependencies:
@@ -11464,18 +11464,18 @@ packages:
       pathe: 2.0.3
     dev: true
 
-  /playwright-core@1.66.0:
-    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
+  /playwright-core@1.66.1:
+    resolution: {integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==}
     engines: {node: '>=20'}
     hasBin: true
     dev: true
 
-  /playwright@1.66.0:
-    resolution: {integrity: sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==}
+  /playwright@1.66.1:
+    resolution: {integrity: sha512-dc9JMi1mUPTn0lNKkxLZQBFbFV3pU2xJjjCKx6mNi20ipII36WjWGsf+Yh/J7HrL5dxl4QtR3G892K/FLabMPw==}
     engines: {node: '>=20'}
     hasBin: true
     dependencies:
-      playwright-core: 1.66.0
+      playwright-core: 1.66.1
     dev: true
 
   /pngjs@5.0.0:
@@ -13733,7 +13733,7 @@ packages:
         optional: true
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/browser-playwright': 5.1.2(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.0)
+      '@vitest/browser-playwright': 5.1.2(playwright@1.66.1)(vite@8.3.8)(vitest@5.1.0)
       '@vitest/coverage-v8': 5.1.2(@vitest/browser@5.1.0)(vitest@5.1.0)
       '@vitest/mocker': 5.1.0(vite@8.3.8)
       chai: 6.3.0
