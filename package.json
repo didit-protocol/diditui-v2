@@ -44,7 +44,7 @@
     "@changesets/cli": "^3.2.0",
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
-    "@commitlint/cz-commitlint": "^21.2.4",
+    "@commitlint/cz-commitlint": "^21.3.0",
     "@manypkg/cli": "^0.25.1",
     "cheerio": "^1.0.0-rc.12",
     "child_process": "^1.0.2",
