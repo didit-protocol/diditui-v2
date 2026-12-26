@@ -1,0 +1,76 @@
+{
+  "name": "diditui",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "author": "Didit <didit.me>",
+  "license": "MIT",
+  "homepage": "https://docs.didit.me/docs/unified-access-sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/didit-protocol/diditui-v2.git"
+  },
+  "bugs": {
+    "url": "git+https://github.com/didit-protocol/diditui-v2/issues"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "storybook": "turbo run preview-storybook",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "lint:fix": "turbo run lint:fix",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "prettier": "prettier --check \"apps/**/*.{js,ts,jsx,tsx,json}\" \"packages/**/*.{js,ts,jsx,tsx,json}\"",
+    "format": "prettier --write \"apps/**/*.{js,ts,jsx,tsx,json}\" \"packages/**/*.{js,ts,jsx,tsx,json}\"",
+    "build-packages": "pnpm turbo run build --filter=@diditui/icons --filter=@diditui/icons-react --filter=@diditui/core",
+    "CI": "pnpm build-packages && pnpm typecheck && pnpm lint && pnpm prettier && pnpm build",
+    "changeset": "changeset",
+    "changeset:version": "changeset version",
+    "release": "turbo run build && node scripts/publish-packages.mjs && changeset tag",
+    "postinstall": "manypkg check",
+    "manypkg:check": "manypkg check",
+    "manypkg:fix": "manypkg fix",
+    "prepare": "husky",
+    "commit": "git-cz"
+  },
+  "config": {
+    "commitizen": {
+      "path": "@commitlint/cz-commitlint"
+    }
+  },
+  "packageManager": "pnpm@8.15.6",
+  "devDependencies": {
+    "@changesets/cli": "^3.2.0",
+    "@commitlint/cli": "^21.2.4",
+    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/cz-commitlint": "^21.3.0",
+    "@manypkg/cli": "^0.25.1",
+    "cheerio": "^1.0.0-rc.12",
+    "child_process": "^1.0.2",
+    "commitizen": "^4.3.2",
+    "fs-extra": "^11.4.1",
+    "glob": "14.0.4",
+    "gray-matter": "^4.0.3",
+    "html-minifier": "^5.5.2",
+    "husky": "^9.1.5",
+    "minimist": "1.2.8",
+    "parse-svg-path": "^0.2.0",
+    "path": "^0.12.7",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "rollup": "^4.67.4",
+    "rollup-plugin-dts": "^6.5.1",
+    "rollup-plugin-esbuild": "^6.1.1",
+    "rollup-plugin-filesize": "10.0.0",
+    "rollup-plugin-license": "^3.8.0",
+    "rollup-plugin-peer-deps-external": "2.2.4",
+    "rollup-plugin-visualizer": "^7.3.0",
+    "slash": "^5.1.0",
+    "svgo": "^4.1.0",
+    "svgpath": "^2.7.3",
+    "svgson": "^5.3.1",
+    "turbo": "^2.11.10",
+    "url": "^0.11.4"
+  }
+}
