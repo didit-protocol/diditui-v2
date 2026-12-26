@@ -133,8 +133,8 @@ importers:
         specifier: ^10.6.7
         version: 10.6.7(storybook@10.6.7)
       '@storybook/addon-docs':
-        specifier: ^10.6.7
-        version: 10.6.7(@types/react-dom@19.3.0)(@types/react@19.3.3)(storybook@10.6.7)
+        specifier: ^11.1.0
+        version: 11.1.0(@types/react@19.3.3)(storybook@10.6.7)
       '@storybook/addon-vitest':
         specifier: ^10.6.7
         version: 10.6.7(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@10.6.7)(vitest@5.1.0)
@@ -5270,26 +5270,22 @@ packages:
       storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
     dev: true
 
-  /@storybook/addon-docs@10.6.7(@types/react-dom@19.3.0)(@types/react@19.3.3)(storybook@10.6.7):
-    resolution: {integrity: sha512-R0SxB+sv99/V1H51JFh5CjiN5Ufpuh8Bho7iT8hhl1NMGLk76BBqq9l63XgCp4d+1k9mXz7BVu7zFLWdf+j/Rg==}
+  /@storybook/addon-docs@11.1.0(@types/react@19.3.3)(storybook@10.6.7):
+    resolution: {integrity: sha512-JAJOv800HYBJRjWVu+/RfGMFcypWn2uK4LBWMb03c51f1Q1/rvHJN4/zZeyJ18IuEJY3qHnvOmO3r8rOEkkyiA==}
     peerDependencies:
-      '@types/react': ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-      storybook: ^10.6.7
+      '@types/react': ^18.0.0 || ^19.0.0
+      storybook: ^11.1.0
     peerDependenciesMeta:
       '@types/react':
         optional: true
     dependencies:
       '@mdx-js/react': 3.1.1(@types/react@19.3.3)(react@19.3.1)
       '@storybook/icons': 2.2.0(react@19.3.1)
-      '@storybook/react-dom-shim': 10.6.7(@types/react-dom@19.3.0)(@types/react@19.3.3)(react-dom@19.3.1)(react@19.3.1)(storybook@10.6.7)
       '@types/react': 19.3.3
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       storybook: 10.6.7(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
-      ts-dedent: 2.3.0
       unplugin: 2.3.11
-    transitivePeerDependencies:
-      - '@types/react-dom'
     dev: true
 
   /@storybook/addon-vitest@10.6.7(@vitest/browser-playwright@5.1.2)(@vitest/browser@5.1.2)(react@19.3.1)(storybook@10.6.7)(vitest@5.1.0):
@@ -13593,7 +13589,7 @@ packages:
     engines: {node: '>=18.12.0'}
     dependencies:
       '@jridgewell/remapping': 2.3.5
-      acorn: 8.19.0
+      acorn: 8.19.2
       picomatch: 4.0.7
       webpack-virtual-modules: 0.6.2
     dev: true
