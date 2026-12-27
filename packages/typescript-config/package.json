@@ -1,0 +1,9 @@
+{
+  "name": "@diditui/typescript-config",
+  "version": "0.0.17",
+  "private": true,
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "@diditui/icons-react",
+  "version": "0.0.20",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/didit-protocol/diditui-v2.git",
+    "directory": "packages/icons-react"
+  },
+  "license": "MIT",
+  "main": "./dist/cjs/didit-icons.cjs",
+  "types": "./dist/esm/didit-icons.d.ts",
+  "module": "./dist/esm/didit-icons.mjs",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "pnpm run clean && pnpm run build:icons && pnpm typecheck && pnpm run build:bundles",
+    "build:icons": "node build.mjs",
+    "build:bundles": "rollup -c ./rollup.config.mjs",
+    "clean": "rm -rf dist && pnpm run clean:icons",
+    "clean:icons": "find . ! -name '.gitkeep' -path '*/src/icons/*' -exec rm -rf {} +",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "imports-check": "attw $(npm pack)"
+  },
+  "devDependencies": {
+    "@diditui/eslint-config": "workspace:*",
+    "@diditui/typescript-config": "workspace:*",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "eslint": "^10.14.0",
+    "postcss": "^8.5.35",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3"
+  },
+  "peerDependencies": {
+    "react": ">= 16"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
