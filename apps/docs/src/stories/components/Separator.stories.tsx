@@ -17,7 +17,6 @@ const meta = {
     orientation: {
       control: "select",
       options: ["horizontal", "vertical"],
-      defaultValue: "horizontal",
     },
   },
 } satisfies Meta<typeof Separator>;

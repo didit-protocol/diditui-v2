@@ -28,16 +28,13 @@ const meta = {
         "success",
         "ghost",
       ],
-      defaultValue: "primary",
     },
     size: {
       control: "select",
       options: ["md", "lg", "icon"],
-      defaultValue: "md",
     },
     disabled: {
       control: "boolean",
-      defaultValue: false,
     },
   },
   // Use `fn` to spy on the onClick arg, which will appear in the actions panel once invoked: https://storybook.js.org/docs/essentials/actions#action-args
