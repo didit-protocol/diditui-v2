@@ -1,0 +1,26 @@
+{
+  "name": "@diditui/eslint-config",
+  "version": "0.0.17",
+  "private": true,
+  "type": "module",
+  "files": [
+    "react.js",
+    "storybook.js"
+  ],
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.14.0",
+    "eslint-config-next": "16.5.3",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-config-turbo": "^2.11.16",
+    "eslint-plugin-mdx": "^3.10.2",
+    "eslint-plugin-only-warn": "^1.2.1",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "eslint-plugin-storybook": "^11.0.6",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.3",
+    "typescript-eslint": "^8.72.2"
+  }
+}
