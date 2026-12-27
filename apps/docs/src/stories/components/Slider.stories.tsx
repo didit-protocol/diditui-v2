@@ -15,7 +15,6 @@ const meta = {
     tooltipBehavior: {
       control: "select",
       options: ["onDrag", "visible"],
-      defaultValue: "onDrag",
     },
   },
 } satisfies Meta<typeof SliderExample>;

@@ -19,11 +19,9 @@ const meta = {
     variant: {
       control: "select",
       options: ["small", "large"],
-      defaultValue: "small",
     },
     disabled: {
       control: "boolean",
-      defaultValue: false,
     },
   },
 } satisfies Meta<typeof Input>;

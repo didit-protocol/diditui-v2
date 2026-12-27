@@ -17,7 +17,6 @@ const meta = {
   argTypes: {
     disabled: {
       control: "boolean",
-      defaultValue: false,
     },
   },
 } satisfies Meta<typeof Textarea>;

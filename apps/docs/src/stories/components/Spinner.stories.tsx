@@ -16,7 +16,6 @@ const meta = {
     size: {
       control: "select",
       options: ["sm", "md", "lg", "xl"],
-      defaultValue: "md",
     },
   },
 } satisfies Meta<typeof Spinner>;
