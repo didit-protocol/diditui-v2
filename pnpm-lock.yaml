@@ -36,8 +36,8 @@ importers:
         specifier: ^11.4.1
         version: 11.4.1
       glob:
-        specifier: 15.0.10
-        version: 15.0.10
+        specifier: 15.0.19
+        version: 15.0.19
       gray-matter:
         specifier: ^4.0.3
         version: 4.0.3
@@ -2110,8 +2110,8 @@ packages:
       wrap-ansi-cjs: /wrap-ansi@7.0.0
     dev: true
 
-  /@isaacs/nonrecursive-glob-match@1.1.13:
-    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
+  /@isaacs/nonrecursive-glob-match@1.1.15:
+    resolution: {integrity: sha512-k5L4bTNYePBv0vodIwXOLYyhJRHKI+V0imNgqVNZSAPf7m7Lsrt+4LwmiPAUAkFeNl/d5/V9c59S/IPSreedNg==}
     dev: true
 
   /@jridgewell/gen-mapping@0.3.13:
@@ -2554,7 +2554,7 @@ packages:
       '@npmcli/name-from-folder': 5.0.0
       '@npmcli/package-json': 8.0.1
       glob: 14.0.9
-      minimatch: 11.0.27
+      minimatch: 11.0.33
     dev: true
 
   /@npmcli/move-file@2.0.1:
@@ -6350,7 +6350,7 @@ packages:
       '@typescript-eslint/types': 8.76.0
       '@typescript-eslint/visitor-keys': 8.76.0
       debug: 4.4.3
-      minimatch: 11.0.27
+      minimatch: 11.0.33
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@5.9.3)
@@ -9122,17 +9122,17 @@ packages:
     resolution: {integrity: sha512-b/6Wnp44YaDWEjgsUduPeOq2X/1/ZvhRpSOwKI5+QpCtLKGpCydMXuQDcmiqFOVosTOoI+g7vXwZrmpz9bU9Lw==}
     engines: {node: 18 || 20 || >=22}
     dependencies:
-      minimatch: 11.0.27
+      minimatch: 11.0.33
       minipass: 7.1.3
       path-scurry: 3.0.3
     dev: true
 
-  /glob@15.0.10:
-    resolution: {integrity: sha512-hl78sqljbrc9wePN2ymY7j+5MHz9cke4ts6N8mz319Iviiky46bDXhtP1mInQgxegnnF87aINzYCv+JKpPxA2Q==}
+  /glob@15.0.19:
+    resolution: {integrity: sha512-klfcn3NaIa3/5dgz/1N6tNPZM9MmJEM0i/zTgX1LELogMMDRN8vbWdeuJ8Z6kg2wrQHZ93nTOwvkTqciLPfuPw==}
     engines: {node: 20 || >=22}
     dependencies:
-      minimatch: 11.0.27
-      path-scurry: 4.1.5
+      minimatch: 11.0.33
+      path-scurry: 4.1.8
     dev: true
 
   /glob@7.2.3:
@@ -10787,11 +10787,11 @@ packages:
       brace-expansion: 5.0.12
     dev: true
 
-  /minimatch@11.0.27:
-    resolution: {integrity: sha512-HQaSFmoT5Cy7s1cXEk2XeYHHywac41rzs7TKboATQgUyaXmgEt+V+MEBknUdMkDTSaEdjUm4UPmOCrWUafR9/Q==}
+  /minimatch@11.0.33:
+    resolution: {integrity: sha512-c3tJtUdqWVMukGJK5Zuw5Ch4dWm3iUYV6+dnHEiAoXedMbXpXBJiP21ZOiUOlYQmsgvORlVZih5gVlDqGQ0ddw==}
     engines: {node: 20 || >=22}
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.13
+      '@isaacs/nonrecursive-glob-match': 1.1.15
       brace-expansion: 5.1.6
     dev: true
 
@@ -11580,8 +11580,8 @@ packages:
       minipass: 7.1.3
     dev: true
 
-  /path-scurry@4.1.5:
-    resolution: {integrity: sha512-yVN2n74Tx+DidAeKDI3u4qjpzNdlbCKQOYZD9pXJ1AD2FiT/ND3t6Mgvh+bMob/wmJMvY3W2dxHHA39EYmx0NA==}
+  /path-scurry@4.1.8:
+    resolution: {integrity: sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==}
     engines: {node: 20 || >=22}
     dev: true
 
@@ -13301,7 +13301,7 @@ packages:
       is-empty: 1.2.0
       is-plain-obj: 4.1.0
       load-plugin: 7.0.1
-      minimatch: 11.0.27
+      minimatch: 11.0.33
       parse-json: 8.3.0
       trough: 2.2.0
       unist-util-inspect: 8.1.0
