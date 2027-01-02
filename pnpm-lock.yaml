@@ -130,8 +130,8 @@ importers:
         specifier: workspace:*
         version: link:../../packages/eslint-config
       '@storybook/addon-a11y':
-        specifier: ^11.1.0
-        version: 11.1.0(storybook@11.1.0)
+        specifier: ^11.1.2
+        version: 11.1.2(storybook@11.1.0)
       '@storybook/addon-docs':
         specifier: ^11.1.0
         version: 11.1.0(@types/react@19.3.3)(storybook@11.1.0)
@@ -5366,10 +5366,10 @@ packages:
     engines: {node: '>=22'}
     dev: true
 
-  /@storybook/addon-a11y@11.1.0(storybook@11.1.0):
-    resolution: {integrity: sha512-DquxTVZjr5xiQKYGNw49f6qukULRs3FKt8SaPNyF/D49YlPU1ivoI02ZKAU6SGKkadC2wklXCwRBkceCnmTmqw==}
+  /@storybook/addon-a11y@11.1.2(storybook@11.1.0):
+    resolution: {integrity: sha512-I2LTJq99tHMFAhE3Fd3vw8vjUXvGh5ty6fWm4DXmSPdyBHWhZf9Z+WmLDsRRTQAyOX1xs0Yw8ykr5xeBCwjsqw==}
     peerDependencies:
-      storybook: ^11.1.0
+      storybook: ^11.1.2
     dependencies:
       axe-core: 4.14.1
       storybook: 11.1.0(@types/react@19.3.3)(prettier@3.10.3)(react@19.3.1)
