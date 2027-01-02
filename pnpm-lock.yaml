@@ -90,8 +90,8 @@ importers:
         specifier: ^4.1.0
         version: 4.1.0
       svgpath:
-        specifier: ^2.7.3
-        version: 2.7.3
+        specifier: ^2.8.0
+        version: 2.8.0
       svgson:
         specifier: ^5.3.1
         version: 5.3.1
@@ -12621,8 +12621,8 @@ packages:
       sax: 1.6.1
     dev: true
 
-  /svgpath@2.7.3:
-    resolution: {integrity: sha512-xiPoKMFkmE5MRceyDVEeobQMeilbROcJtGHxVZuHoFSAr3kL7N5MlN2Vmjmdh7qHh8oYCNnIIuNL07RmXx9pBw==}
+  /svgpath@2.8.0:
+    resolution: {integrity: sha512-4fevumFPWW0bcJK9oRbloLpBKoP3CFcv98lQYXAKPJQJdUQx6RBqIPBrfxlFkT2/tY9sXZ5fR4UdsT2ACBdxWA==}
     dev: true
 
   /svgson@5.3.1:
