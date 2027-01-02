@@ -37,7 +37,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^10.14.0",
     "playwright": "^1.66.1",
-    "storybook": "^11.1.0",
+    "storybook": "^11.1.2",
     "tailwindcss": "^4.3.5",
     "tw-animate-css": "^1.5.0",
     "typescript": "~5.9.3",
